@@ -1,0 +1,24 @@
+{
+  "name": "blog-subscription-worker",
+  "version": "1.0.0",
+  "description": "Blog Subscription Worker - RSS to Marketo email digest system",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "rss",
+    "marketo",
+    "email",
+    "digest"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^4.93.1"
+  }
+}

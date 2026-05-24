@@ -1,0 +1,17 @@
+name = "blog-subscription-worker"
+main = "src/index.js"
+compatibility_date = "2024-09-23"
+
+[triggers]
+crons = ["0 13 * * *"]
+
+[[kv_namespaces]]
+binding = "BLOG_STATE"
+id = "87464cf47f414fcea1c208eb5297ab3d"
+
+[vars]
+MAX_DIGEST_POSTS = "10"
+RSS_FEED_URL = "https://rss-tester.burritobots.worker..."
+SEND_DIGEST_EMAILS = "true"
+SEND_INSTANT_EMAILS = "true"
+DIGEST_CRON = "0 13 * * *"
